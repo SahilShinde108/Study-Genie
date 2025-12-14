@@ -1,10 +1,7 @@
 
 import React from 'react';
-
 import KnowledgeHeatmap from './KnowledgeHeatmap';
 import { FireIcon, BookOpenIcon } from './icons';
-
-
 
 const ProgressBar = ({ subject, score, count }) => {
     const averageScore = count > 0 ? Math.round(score / count) : 0;

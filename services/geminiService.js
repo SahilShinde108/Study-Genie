@@ -1,3 +1,4 @@
+
 import { GoogleGenAI, Type } from "@google/genai";
 
 // IMPORTANT: This file assumes that `process.env.API_KEY` is set in the environment.
